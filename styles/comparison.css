@@ -1,0 +1,198 @@
+:root {
+  --paper: #fff7e7;
+  --wood: #552706;
+  --gold: #d9953f;
+  --green: #82a80c;
+  --ink: #2e2118;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  min-height: 100vh;
+  color: var(--ink);
+  background: #202020;
+  font-family: "Noto Sans KR", "Malgun Gothic", system-ui, sans-serif;
+}
+
+button,
+input {
+  font: inherit;
+}
+
+button:focus-visible,
+input:focus-visible {
+  outline: 3px solid #4aa1e8;
+  outline-offset: 3px;
+}
+
+.comparison-shell {
+  display: grid;
+  min-height: 100vh;
+  grid-template-rows: auto 1fr auto;
+}
+
+.comparison-header,
+.comparison-controls {
+  position: relative;
+  z-index: 4;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 16px;
+  padding: 12px 18px;
+  color: #fff;
+  background: #2d2a26;
+  border-color: #51483f;
+}
+
+.comparison-header {
+  border-bottom: 1px solid #51483f;
+}
+
+.comparison-header > div {
+  display: grid;
+  gap: 2px;
+}
+
+.comparison-header strong {
+  font-size: 1rem;
+}
+
+.comparison-header span,
+.comparison-controls label,
+.comparison-controls output {
+  color: #d7cdc0;
+  font-size: 0.76rem;
+}
+
+.mode-switch {
+  display: inline-grid;
+  grid-template-columns: 1fr 1fr 1fr;
+  padding: 3px;
+  border: 1px solid #675b4e;
+  border-radius: 8px;
+  background: #171717;
+}
+
+.mode-switch button {
+  min-height: 32px;
+  padding: 4px 12px;
+  border: 0;
+  border-radius: 5px;
+  color: #cfc7bd;
+  background: transparent;
+  font-size: 0.78rem;
+  font-weight: 800;
+  cursor: pointer;
+}
+
+.mode-switch button.active {
+  color: #2e210a;
+  background: #f0c673;
+}
+
+.comparison-stage {
+  position: relative;
+  width: min(100%, 520px);
+  height: auto;
+  max-height: calc(100vh - 126px);
+  margin: auto;
+  aspect-ratio: 9 / 16;
+  overflow: hidden;
+  background: var(--paper);
+  box-shadow: 0 0 40px rgba(0, 0, 0, 0.45);
+}
+
+.reference-layer,
+#live-preview,
+.center-guide {
+  position: absolute;
+  inset: 0;
+}
+
+.reference-layer {
+  overflow: hidden;
+  background: var(--paper);
+}
+
+#reference-image {
+  position: absolute;
+  left: 0;
+  top: 0;
+  display: block;
+  max-width: none;
+}
+
+.comparison-stage.name-mode #reference-image {
+  width: auto;
+  height: 100%;
+}
+
+.comparison-stage.game-mode #reference-image {
+  width: 100%;
+  height: 100%;
+  object-fit: fill;
+}
+
+.comparison-stage.gameover-mode #reference-image {
+  left: -100%;
+  width: auto;
+  height: 100%;
+}
+
+#live-preview {
+  z-index: 2;
+  width: 100%;
+  height: 100%;
+  border: 0;
+  opacity: 0.58;
+  background: transparent;
+}
+
+.center-guide {
+  z-index: 3;
+  pointer-events: none;
+  border-left: 1px solid rgba(33, 150, 243, 0.62);
+  border-right: 1px solid rgba(33, 150, 243, 0.62);
+  transform: scaleX(0.5);
+}
+
+.comparison-controls {
+  justify-content: center;
+  border-top: 1px solid #51483f;
+}
+
+#opacity-control {
+  width: min(42vw, 300px);
+  accent-color: var(--green);
+}
+
+.comparison-controls output {
+  width: 42px;
+  text-align: right;
+}
+
+@media (max-width: 620px) {
+  .comparison-header {
+    align-items: stretch;
+    flex-direction: column;
+    gap: 8px;
+  }
+
+  .comparison-header > div {
+    text-align: center;
+  }
+
+  .comparison-stage {
+    max-height: calc(100vh - 172px);
+  }
+
+  .comparison-controls {
+    gap: 9px;
+    padding-inline: 10px;
+  }
+}

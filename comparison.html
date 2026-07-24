@@ -1,0 +1,47 @@
+<!doctype html>
+<html lang="ko">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>오재숙게임 초안 비교</title>
+    <link rel="icon" href="data:," />
+    <link rel="stylesheet" href="styles/comparison.css" />
+  </head>
+  <body>
+    <main class="comparison-shell">
+      <header class="comparison-header">
+        <div>
+          <strong>초안 비교</strong>
+          <span>초안 위에 실제 게임을 겹쳐 봅니다.</span>
+        </div>
+        <nav class="mode-switch" aria-label="비교 화면 선택">
+          <button id="name-mode-button" type="button" class="active" aria-pressed="true">이름 화면</button>
+          <button id="game-mode-button" type="button" aria-pressed="false">게임 화면</button>
+          <button id="gameover-mode-button" type="button" aria-pressed="false">게임오버</button>
+        </nav>
+      </header>
+
+      <section id="comparison-stage" class="comparison-stage name-mode" aria-label="초안과 실제 게임 비교">
+        <div class="reference-layer" aria-hidden="true">
+          <img
+            id="reference-image"
+            src="assets/concepts/flow-screens-concept.png"
+            data-name-source="assets/concepts/flow-screens-concept.png"
+            data-game-source="assets/concepts/main-screen-concept.png"
+            alt=""
+          />
+        </div>
+        <iframe id="live-preview" src="/" title="실제 오재숙게임"></iframe>
+        <div class="center-guide" aria-hidden="true"></div>
+      </section>
+
+      <footer class="comparison-controls">
+        <label for="opacity-control">실제 게임 투명도</label>
+        <input id="opacity-control" type="range" min="0" max="100" value="58" />
+        <output id="opacity-value" for="opacity-control">58%</output>
+      </footer>
+    </main>
+
+    <script src="scripts/comparison.js"></script>
+  </body>
+</html>

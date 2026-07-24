@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 72 100" role="img" aria-label="Month 4 card">
+  <rect width="72" height="100" rx="8" fill="#fff8ea"/>
+  <rect x="3" y="3" width="66" height="94" rx="6" fill="none" stroke="#bf1515" stroke-width="4"/>
+  <path d="M13 20 C29 8 47 10 61 23" fill="none" stroke="#334c1f" stroke-width="6" stroke-linecap="round"/>
+  <path d="M20 27 C21 42 18 58 12 78" fill="none" stroke="#334c1f" stroke-width="3" stroke-linecap="round"/>
+  <path d="M36 25 C37 44 34 64 28 88" fill="none" stroke="#334c1f" stroke-width="3" stroke-linecap="round"/>
+  <path d="M53 29 C54 46 51 61 45 81" fill="none" stroke="#334c1f" stroke-width="3" stroke-linecap="round"/>
+  <g fill="#8060cf">
+    <ellipse cx="18" cy="43" rx="8" ry="5" transform="rotate(-18 18 43)"/>
+    <ellipse cx="32" cy="50" rx="9" ry="5" transform="rotate(14 32 50)"/>
+    <ellipse cx="50" cy="45" rx="8" ry="5" transform="rotate(-10 50 45)"/>
+    <ellipse cx="25" cy="66" rx="8" ry="5" transform="rotate(20 25 66)"/>
+    <ellipse cx="44" cy="68" rx="9" ry="5" transform="rotate(-15 44 68)"/>
+  </g>
+  <text x="57" y="88" text-anchor="middle" font-family="Arial, sans-serif" font-size="22" font-weight="900" fill="#222">4</text>
+</svg>

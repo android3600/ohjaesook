@@ -1,0 +1,386 @@
+[
+  {
+    "month": 1,
+    "variant": 0,
+    "koreanName": "송학",
+    "plant": "소나무",
+    "role": "광: 학과 해",
+    "asset": "assets/cards/generated/month-01-01.png"
+  },
+  {
+    "month": 1,
+    "variant": 1,
+    "koreanName": "송학",
+    "plant": "소나무",
+    "role": "홍단",
+    "asset": "assets/cards/generated/month-01-02.png"
+  },
+  {
+    "month": 1,
+    "variant": 2,
+    "koreanName": "송학",
+    "plant": "소나무",
+    "role": "피: 소나무",
+    "asset": "assets/cards/generated/month-01-03.png"
+  },
+  {
+    "month": 1,
+    "variant": 3,
+    "koreanName": "송학",
+    "plant": "소나무",
+    "role": "피: 소나무",
+    "asset": "assets/cards/generated/month-01-04.png"
+  },
+  {
+    "month": 2,
+    "variant": 0,
+    "koreanName": "매조",
+    "plant": "매화",
+    "role": "열끗: 새",
+    "asset": "assets/cards/generated/month-02-01.png"
+  },
+  {
+    "month": 2,
+    "variant": 1,
+    "koreanName": "매조",
+    "plant": "매화",
+    "role": "홍단",
+    "asset": "assets/cards/generated/month-02-02.png"
+  },
+  {
+    "month": 2,
+    "variant": 2,
+    "koreanName": "매조",
+    "plant": "매화",
+    "role": "피: 매화",
+    "asset": "assets/cards/generated/month-02-03.png"
+  },
+  {
+    "month": 2,
+    "variant": 3,
+    "koreanName": "매조",
+    "plant": "매화",
+    "role": "피: 매화",
+    "asset": "assets/cards/generated/month-02-04.png"
+  },
+  {
+    "month": 3,
+    "variant": 0,
+    "koreanName": "벚꽃",
+    "plant": "벚꽃",
+    "role": "광: 장막",
+    "asset": "assets/cards/generated/month-03-01.png"
+  },
+  {
+    "month": 3,
+    "variant": 1,
+    "koreanName": "벚꽃",
+    "plant": "벚꽃",
+    "role": "홍단",
+    "asset": "assets/cards/generated/month-03-02.png"
+  },
+  {
+    "month": 3,
+    "variant": 2,
+    "koreanName": "벚꽃",
+    "plant": "벚꽃",
+    "role": "피: 벚꽃",
+    "asset": "assets/cards/generated/month-03-03.png"
+  },
+  {
+    "month": 3,
+    "variant": 3,
+    "koreanName": "벚꽃",
+    "plant": "벚꽃",
+    "role": "피: 벚꽃",
+    "asset": "assets/cards/generated/month-03-04.png"
+  },
+  {
+    "month": 4,
+    "variant": 0,
+    "koreanName": "흑싸리",
+    "plant": "등나무",
+    "role": "열끗: 두견새",
+    "asset": "assets/cards/generated/month-04-01.png"
+  },
+  {
+    "month": 4,
+    "variant": 1,
+    "koreanName": "흑싸리",
+    "plant": "등나무",
+    "role": "초단",
+    "asset": "assets/cards/generated/month-04-02.png"
+  },
+  {
+    "month": 4,
+    "variant": 2,
+    "koreanName": "흑싸리",
+    "plant": "등나무",
+    "role": "피: 등나무",
+    "asset": "assets/cards/generated/month-04-03.png"
+  },
+  {
+    "month": 4,
+    "variant": 3,
+    "koreanName": "흑싸리",
+    "plant": "등나무",
+    "role": "피: 등나무",
+    "asset": "assets/cards/generated/month-04-04.png"
+  },
+  {
+    "month": 5,
+    "variant": 0,
+    "koreanName": "난초",
+    "plant": "창포",
+    "role": "열끗: 다리",
+    "asset": "assets/cards/generated/month-05-01.png"
+  },
+  {
+    "month": 5,
+    "variant": 1,
+    "koreanName": "난초",
+    "plant": "창포",
+    "role": "초단",
+    "asset": "assets/cards/generated/month-05-02.png"
+  },
+  {
+    "month": 5,
+    "variant": 2,
+    "koreanName": "난초",
+    "plant": "창포",
+    "role": "피: 창포",
+    "asset": "assets/cards/generated/month-05-03.png"
+  },
+  {
+    "month": 5,
+    "variant": 3,
+    "koreanName": "난초",
+    "plant": "창포",
+    "role": "피: 창포",
+    "asset": "assets/cards/generated/month-05-04.png"
+  },
+  {
+    "month": 6,
+    "variant": 0,
+    "koreanName": "모란",
+    "plant": "모란",
+    "role": "열끗: 나비",
+    "asset": "assets/cards/generated/month-06-01.png"
+  },
+  {
+    "month": 6,
+    "variant": 1,
+    "koreanName": "모란",
+    "plant": "모란",
+    "role": "청단",
+    "asset": "assets/cards/generated/month-06-02.png"
+  },
+  {
+    "month": 6,
+    "variant": 2,
+    "koreanName": "모란",
+    "plant": "모란",
+    "role": "피: 모란",
+    "asset": "assets/cards/generated/month-06-03.png"
+  },
+  {
+    "month": 6,
+    "variant": 3,
+    "koreanName": "모란",
+    "plant": "모란",
+    "role": "피: 모란",
+    "asset": "assets/cards/generated/month-06-04.png"
+  },
+  {
+    "month": 7,
+    "variant": 0,
+    "koreanName": "홍싸리",
+    "plant": "싸리",
+    "role": "열끗: 멧돼지",
+    "asset": "assets/cards/generated/month-07-01.png"
+  },
+  {
+    "month": 7,
+    "variant": 1,
+    "koreanName": "홍싸리",
+    "plant": "싸리",
+    "role": "초단",
+    "asset": "assets/cards/generated/month-07-02.png"
+  },
+  {
+    "month": 7,
+    "variant": 2,
+    "koreanName": "홍싸리",
+    "plant": "싸리",
+    "role": "피: 싸리",
+    "asset": "assets/cards/generated/month-07-03.png"
+  },
+  {
+    "month": 7,
+    "variant": 3,
+    "koreanName": "홍싸리",
+    "plant": "싸리",
+    "role": "피: 싸리",
+    "asset": "assets/cards/generated/month-07-04.png"
+  },
+  {
+    "month": 8,
+    "variant": 0,
+    "koreanName": "공산",
+    "plant": "억새",
+    "role": "광: 달",
+    "asset": "assets/cards/generated/month-08-01.png"
+  },
+  {
+    "month": 8,
+    "variant": 1,
+    "koreanName": "공산",
+    "plant": "억새",
+    "role": "열끗: 기러기",
+    "asset": "assets/cards/generated/month-08-02.png"
+  },
+  {
+    "month": 8,
+    "variant": 2,
+    "koreanName": "공산",
+    "plant": "억새",
+    "role": "피: 억새",
+    "asset": "assets/cards/generated/month-08-03.png"
+  },
+  {
+    "month": 8,
+    "variant": 3,
+    "koreanName": "공산",
+    "plant": "억새",
+    "role": "피: 억새",
+    "asset": "assets/cards/generated/month-08-04.png"
+  },
+  {
+    "month": 9,
+    "variant": 0,
+    "koreanName": "국진",
+    "plant": "국화",
+    "role": "열끗: 술잔",
+    "asset": "assets/cards/generated/month-09-01.png"
+  },
+  {
+    "month": 9,
+    "variant": 1,
+    "koreanName": "국진",
+    "plant": "국화",
+    "role": "청단",
+    "asset": "assets/cards/generated/month-09-02.png"
+  },
+  {
+    "month": 9,
+    "variant": 2,
+    "koreanName": "국진",
+    "plant": "국화",
+    "role": "피: 국화",
+    "asset": "assets/cards/generated/month-09-03.png"
+  },
+  {
+    "month": 9,
+    "variant": 3,
+    "koreanName": "국진",
+    "plant": "국화",
+    "role": "피: 국화",
+    "asset": "assets/cards/generated/month-09-04.png"
+  },
+  {
+    "month": 10,
+    "variant": 0,
+    "koreanName": "단풍",
+    "plant": "단풍",
+    "role": "열끗: 사슴",
+    "asset": "assets/cards/generated/month-10-01.png"
+  },
+  {
+    "month": 10,
+    "variant": 1,
+    "koreanName": "단풍",
+    "plant": "단풍",
+    "role": "청단",
+    "asset": "assets/cards/generated/month-10-02.png"
+  },
+  {
+    "month": 10,
+    "variant": 2,
+    "koreanName": "단풍",
+    "plant": "단풍",
+    "role": "피: 단풍",
+    "asset": "assets/cards/generated/month-10-03.png"
+  },
+  {
+    "month": 10,
+    "variant": 3,
+    "koreanName": "단풍",
+    "plant": "단풍",
+    "role": "피: 단풍",
+    "asset": "assets/cards/generated/month-10-04.png"
+  },
+  {
+    "month": 11,
+    "variant": 0,
+    "koreanName": "오동",
+    "plant": "오동",
+    "role": "광: 봉황",
+    "asset": "assets/cards/generated/month-11-01.png"
+  },
+  {
+    "month": 11,
+    "variant": 1,
+    "koreanName": "오동",
+    "plant": "오동",
+    "role": "피: 오동",
+    "asset": "assets/cards/generated/month-11-02.png"
+  },
+  {
+    "month": 11,
+    "variant": 2,
+    "koreanName": "오동",
+    "plant": "오동",
+    "role": "피: 오동",
+    "asset": "assets/cards/generated/month-11-03.png"
+  },
+  {
+    "month": 11,
+    "variant": 3,
+    "koreanName": "오동",
+    "plant": "오동",
+    "role": "쌍피: 오동",
+    "asset": "assets/cards/generated/month-11-04.png"
+  },
+  {
+    "month": 12,
+    "variant": 0,
+    "koreanName": "비",
+    "plant": "버드나무",
+    "role": "광: 비광",
+    "asset": "assets/cards/generated/month-12-01.png"
+  },
+  {
+    "month": 12,
+    "variant": 1,
+    "koreanName": "비",
+    "plant": "버드나무",
+    "role": "열끗: 제비",
+    "asset": "assets/cards/generated/month-12-02.png"
+  },
+  {
+    "month": 12,
+    "variant": 2,
+    "koreanName": "비",
+    "plant": "버드나무",
+    "role": "띠: 비",
+    "asset": "assets/cards/generated/month-12-03.png"
+  },
+  {
+    "month": 12,
+    "variant": 3,
+    "koreanName": "비",
+    "plant": "버드나무",
+    "role": "쌍피: 번개",
+    "asset": "assets/cards/generated/month-12-04.png"
+  }
+]

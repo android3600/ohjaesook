@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 72 100" role="img" aria-label="Month 3 card">
+  <rect width="72" height="100" rx="8" fill="#fff8ea"/>
+  <rect x="3" y="3" width="66" height="94" rx="6" fill="none" stroke="#bf1515" stroke-width="4"/>
+  <rect x="9" y="9" width="54" height="26" rx="3" fill="#e03d2c"/>
+  <path d="M13 35 C18 48 18 64 12 88" fill="none" stroke="#5b3116" stroke-width="4" stroke-linecap="round"/>
+  <path d="M58 35 C53 49 53 66 60 88" fill="none" stroke="#5b3116" stroke-width="4" stroke-linecap="round"/>
+  <g fill="#f6c6d2" stroke="#d24a6a" stroke-width="1">
+    <circle cx="17" cy="55" r="6"/><circle cx="27" cy="48" r="5"/><circle cx="39" cy="57" r="6"/>
+    <circle cx="50" cy="47" r="5"/><circle cx="56" cy="63" r="6"/><circle cx="30" cy="70" r="5"/>
+  </g>
+  <path d="M18 17 H54" stroke="#f6d783" stroke-width="5" stroke-linecap="round"/>
+  <text x="36" y="29" text-anchor="middle" font-family="Arial, sans-serif" font-size="22" font-weight="900" fill="#fff">3</text>
+</svg>

@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 72 100" role="img" aria-label="Month 12 card">
+  <rect width="72" height="100" rx="8" fill="#fff8ea"/>
+  <rect x="3" y="3" width="66" height="94" rx="6" fill="none" stroke="#bf1515" stroke-width="4"/>
+  <rect x="8" y="8" width="56" height="84" rx="4" fill="#f5f5ef"/>
+  <path d="M11 76 C22 57 35 36 52 12" fill="none" stroke="#212126" stroke-width="7" stroke-linecap="round"/>
+  <path d="M45 19 C53 31 57 45 57 67" fill="none" stroke="#212126" stroke-width="5" stroke-linecap="round"/>
+  <path d="M13 86 C27 78 47 78 60 86" fill="none" stroke="#212126" stroke-width="6" stroke-linecap="round"/>
+  <path d="M18 22 H38 L33 40 H18 Z" fill="#d7191c"/>
+  <path d="M39 48 H60 L55 66 H39 Z" fill="#d7191c"/>
+  <path d="M18 22 H38 M39 48 H60" stroke="#f5d26b" stroke-width="2"/>
+  <text x="29" y="38" text-anchor="middle" font-family="Arial, sans-serif" font-size="18" font-weight="900" fill="#fff">12</text>
+</svg>
